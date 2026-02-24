@@ -1,0 +1,20 @@
+{
+  "allowed_apps": [
+    {
+      "name": "chrome.exe",
+      "time_windows": [
+        {
+          "start": "09:00",
+          "end": "17:00"
+        }
+      ]
+    },
+    {
+      "name": "notepad.exe",
+      "time_windows": []
+    }
+  ],
+  "max_active_minutes": 45,
+  "log_file": "C:\\ProgramData\\Clanker\\logs\\clanker.log",
+  "check_interval_sec": 5
+}
